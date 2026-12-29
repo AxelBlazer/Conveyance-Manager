@@ -1,14 +1,13 @@
-[README.md](https://github.com/user-attachments/files/36954483/README.md)
 # Conveyance Manager
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js >= 24.15.0](https://img.shields.io/badge/node.js-24.15%2B-brightgreen)](https://nodejs.org/)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/AxelBlazer/git-conveyance-manager)
+[![GitHub repo](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/your-username/git-conveyance-manager)
 
 Monthly expense tracker (travel, advance, other expense, overtime, food payment) —
 Node.js 24.15+ with built-in SQLite, no npm dependencies, no cloud services.
 
-**Repository:** [https://github.com/AxelBlazer/conveyance-manager](https://github.com/AxelBlazer/conveyance-manager)
+**Repository:** [https://github.com/your-username/git-conveyance-manager](https://github.com/your-username/git-conveyance-manager)
 
 ---
 
@@ -39,8 +38,8 @@ Node.js 24.15+ with built-in SQLite, no npm dependencies, no cloud services.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AxelBlazer/conveyance-manager.git
-cd conveyance-manager
+git clone https://github.com/your-username/git-conveyance-manager.git
+cd git-conveyance-manager
 
 # 2. Install dependencies (none required - built-in SQLite)
 #    If needed: npm install
@@ -267,4 +266,4 @@ MIT
 
 ---
 
-*Generated for GitHub repository: [AxelBlazer/conveyance-manager](https://github.com/AxelBlazer/conveyance-manager)*
+*Generated for GitHub repository: [your-username/git-conveyance-manager](https://github.com/your-username/git-conveyance-manager)*

@@ -1,0 +1,18 @@
+{
+  "name": "conveyance-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local monthly conveyance and expense manager with SQLite and Excel export",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node scripts/tools.cjs test",
+    "backup": "node scripts/tools.cjs backup",
+    "restore": "node scripts/tools.cjs restore"
+  },
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0"
+  }
+}
